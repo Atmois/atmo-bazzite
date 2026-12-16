@@ -46,6 +46,7 @@ As I do not build my own ISO files you will need to install Bazzite first and th
 - [PHP](https://php.net/)
 - [Piper](https://github.com/libratbag/piper)
 - [Picard](https://picard.musicbrainz.org/)
+- [PyGame](https://www.pygame.org/)
 - [Stellarium](https://stellarium.org/)
 - [Telnet](https://gnu.org/software/inetutils/)
 - [Thunderbird](https://thunderbird.net/)

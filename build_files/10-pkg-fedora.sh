@@ -29,6 +29,7 @@ fedoraPackages=(
     "obs-studio"
     "php"
     "picard"
+    "python3-pygame"
     "stellarium"
     "telnet"
     "thunderbird"
